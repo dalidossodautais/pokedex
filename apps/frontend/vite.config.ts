@@ -15,6 +15,7 @@ export default defineConfig({
     include: ["@pokedex/ui"],
   },
   server: {
+    host: true,
     proxy: {
       "/api/pokemon": {
         target: "http://localhost:3000",
